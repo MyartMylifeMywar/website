@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Website</title>
+  <title>My Art My Life My War</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,78 +21,93 @@
       font-family: "Courier Prime", "Courier New", monospace;
     }
 
-    .page {
+    main {
       width: min(100% - 48px, 1360px);
       margin: 32px auto;
     }
 
     .header-image {
-      width: 100%;
-      height: 420px;
-      background: #f1f1f1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #777;
-      font-size: 16px;
-    }
-
-    .header-image img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
       display: block;
+      width: 100%;
+      height: auto;
     }
 
-    .text-box {
+    .statement {
       max-width: 850px;
       margin-top: 32px;
       font-size: 20px;
-      line-height: 1.25;
+      line-height: 1.3;
     }
 
-    .text-box h1 {
-      margin: 0 0 4px;
+    .statement h1 {
+      margin: 0 0 20px;
       font-size: 22px;
-      font-weight: 700;
     }
 
-    .text-box p {
-      margin: 0;
+    .statement h2 {
+      margin: 0 0 24px;
+      font-size: 22px;
+      font-weight: 400;
+    }
+
+    .statement p {
+      margin: 0 0 18px;
+    }
+
+    .closing {
+      margin-top: 110px !important;
     }
 
     @media (max-width: 600px) {
-      .page {
+      main {
         width: calc(100% - 32px);
-        margin-top: 16px;
+        margin: 16px auto;
       }
 
-      .header-image {
-        height: 260px;
-      }
-
-      .text-box {
+      .statement {
         margin-top: 22px;
         font-size: 17px;
       }
 
-      .text-box h1 {
+      .statement h1,
+      .statement h2 {
         font-size: 19px;
+      }
+
+      .closing {
+        margin-top: 70px !important;
       }
     }
   </style>
 </head>
 
 <body>
-  <main class="page">
-    <div class="header-image">
-      <!-- Add your image later by replacing this message with an image. -->
-      Header image goes here
-    </div>
+  <main>
+    <img
+      class="header-image"
+      src="my-room-my-art-my-war.png"
+      alt="Red and white artwork reading “You Loved A Message”"
+    >
 
-    <section class="text-box">
-      <h1>Your Heading Here</h1>
-      <p>Your text goes here. This area uses a typewriter-style font like the example.</p>
+    <section class="statement">
+      <h1>Statement</h1>
+      <h2>My Art My Life My War</h2>
+
+      <p>My Art My Life My War is the united form of thought evident only through self imposition, destruction, and universe.</p>
+
+      <p>Only in Art is there Life and only in Life is there War.</p>
+
+      <p>To experience the obviousness of the world around us, one must use a method of thought rooted deeply in the profoundness of abstraction. Not in Truth but in a truth like manner that exposes all that is to be exposed.</p>
+
+      <p>To my best friend Sara, I love you.</p>
+
+      <p>To Simon, Fuck you.</p>
+
+      <p>A reminder that You Loved a Message,</p>
+
+      <p>ALW</p>
+
+      <p class="closing">A method rooted deeply in the profoundness of abstraction can the obviousness of the world around us be seen. Not in Truth but in a truth like manner that exposes all that is to be exposed.</p>
     </section>
   </main>
 </body>
